@@ -1,0 +1,23 @@
+{
+  "name": "ປະຕິທິນລາວ - Lao Calendar",
+  "short_name": "ປະຕິທິນລາວ",
+  "description": "ປະຕິທິນລາວ ຈັນທະຄະຕິ ວັນສິນ ບຸນ ວັນພັກ ວັນດີຕາມຕຳລາ ບັນທຶກວຽກ ແລະ ແຈ້ງເຕືອນ",
+  "id": "./",
+  "start_url": "./?source=pwa",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0B1220",
+  "theme_color": "#0B1220",
+  "lang": "lo",
+  "categories": ["productivity", "lifestyle"],
+  "icons": [
+    {"src": "icons/app-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any"},
+    {"src": "icons/app-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any"},
+    {"src": "icons/app-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
+  ],
+  "shortcuts": [
+    {"name": "ໝໍດູ AI", "url": "./?v=ai", "icons": [{"src": "icons/app-192.png", "sizes": "192x192"}]},
+    {"name": "ບັນທຶກວຽກ", "url": "./?v=tasks", "icons": [{"src": "icons/app-192.png", "sizes": "192x192"}]}
+  ]
+}
